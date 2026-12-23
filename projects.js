@@ -126,10 +126,10 @@ const PROJECTS = [
     marquee: "HAPPY GO 2026",
     sections: [
       { label: "CONTEXT", text: "HAPPY GO 年度最大兌點活動「2026 兌最大」週年慶活動頁（2026/10/19–12/31），整合四大抽獎活動、週年慶兌換專區與品牌合作版位。" },
-      { label: "STRATEGY", text: "以明亮週年慶派對風主視覺抓住目光，長頁中以編號卡片與專區標題建立資訊層級，引導會員兌點與參與抽獎。活動頁：https://event.happygocard.com.tw/app/appmember/2026points/2026pointsanniversary.html" }
+      { label: "STRATEGY", text: "以明亮週年慶派對風主視覺抓住目光，長頁中以編號卡片與專區標題建立資訊層級，引導會員兌點與參與抽獎" }
     ],
     images: [
-      { src: "https://event.happygocard.com.tw/app/appmember/2026points/images/pc_title_surprise.png", caption: "活動主視覺" },
+      { src: "https://event.happygocard.com.tw/app/appmember/2026points/images/OG.png", caption: "活動主視覺" },
       { src: "https://event.happygocard.com.tw/app/appmember/2026points/images/pc_card1.png", caption: "四大抽獎活動卡片" },
       { src: "https://event.happygocard.com.tw/app/appmember/2026points/images/pc_title_anniv.png", caption: "週年慶兌換專區" }
     ]
