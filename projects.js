@@ -68,7 +68,7 @@ const PROJECTS = [
     marquee: "BUSINESS WEEKLY ACADEMY",
     sections: [
       { label: "CONTEXT", text: "針對全台最有影響力的CEO共學平台進行官網改版。目標客群為金字塔頂端管理者，需打造RWD響應式且具權威感的頂級瀏覽體驗。" },
-      { label: "CONCEPT", text: "以「尊爵黑」搭配「金屬髮絲紋」奠定權威感。運用品牌紅色的銳利箭頭造型，象徵「強者」前進的動能。高對比文字呼應「與強者為伍，與智者同行」的精神。" }
+      { label: "CONCEPT", text: "以「尊爵黑」搭配「金屬髮絲紋」奠定權威感。運用品牌紅色的銳利箭頭造型，象徵「強者」前進的動能。高對比文字呼應「與強者為伍，與智者同行」的精神。", link: "https://bwlearning.businessweekly.com.tw/", linkText: "查看活動頁 →" }
     ],
     images: [
       { src: "images/project4-main.webp", caption: "網站主視覺" },
