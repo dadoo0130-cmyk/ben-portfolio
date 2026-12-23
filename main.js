@@ -51,6 +51,7 @@
     (p.sections || []).forEach((s) => {
       const box = el("div", "p-context-box");
       box.append(el("div", "p-subtitle", s.label), el("p", "p-text", s.text));
+      if (s.link) { const a = el("a", "p-link", s.linkText || s.link); a.href = s.link; a.target = "_blank"; a.rel = "noopener"; box.appendChild(a); }
       sticky.appendChild(box);
     });
     side.appendChild(sticky);
