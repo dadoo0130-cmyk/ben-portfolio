@@ -82,11 +82,12 @@ const PROJECTS = [
     marquee: "HAPPY GO",
     sections: [
       { label: "CONTEXT", text: "全台最大點數平台。挑戰在於在EDM、社群廣告、APP推播中，設計出能瞬間「喚醒」會員並驅動點擊的素材。" },
-      { label: "STRATEGY", text: "設計調性講求「瞬間抓住目光」。針對「點數經濟」核心（如限時搶券、點數大富翁），使用高彩度配色與清晰重點文字，提升點擊率。" }
+      { label: "STRATEGY", text: "設計調性講求「瞬間抓住目光」。針對「點數經濟」核心（如限時搶券、點數大富翁），使用高彩度配色與清晰重點文字，提升點擊率。" },
+      { label: "LATEST WORK", text: "最新上線作品：HAPPY GO「2026 兌最大」週年慶活動頁（2026/10/19–12/31），年度最大兌點活動主視覺與活動頁設計，整合四大抽獎活動、週年慶兌換專區與品牌合作版位。", link: "https://event.happygocard.com.tw/app/appmember/2026points/2026pointsanniversary.html", linkText: "查看活動頁 →" }
     ],
     images: [
       { src: "images/project5-main.webp", caption: "APP推播與活動Banner合輯" },
-      { src: "images/project5-1.webp", caption: "活動Banner" },
+      { src: "https://event.happygocard.com.tw/app/appmember/2026points/images/OG.png", caption: "2026 兌最大週年慶活動主視覺" },
       { src: "images/project5-2.webp", caption: "活動Banner" }
     ]
   },
@@ -117,21 +118,6 @@ const PROJECTS = [
       { src: "images/project7-main.webp", caption: "企業財報封面設計" },
       { src: "images/project7-1.webp", caption: "企業財報封面設計" },
       { src: "images/project7-2.webp", caption: "企業財報封面設計" }
-    ]
-  },
-
-  {
-    type: "DIGITAL MARKETING",
-    title: ["HAPPY GO 2026 兌最大", "週年慶活動頁"],
-    marquee: "HAPPY GO 2026",
-    sections: [
-      { label: "CONTEXT", text: "HAPPY GO 年度最大兌點活動「2026 兌最大」週年慶活動頁（2026/10/19–12/31），整合四大抽獎活動、週年慶兌換專區與品牌合作版位。" },
-      { label: "STRATEGY", text: "以明亮週年慶派對風主視覺抓住目光，長頁中以編號卡片與專區標題建立資訊層級，引導會員兌點與參與抽獎" }
-    ],
-    images: [
-      { src: "https://event.happygocard.com.tw/app/appmember/2026points/images/OG.png", caption: "活動主視覺" },
-      { src: "https://event.happygocard.com.tw/app/appmember/2026points/images/pc_card1.png", caption: "四大抽獎活動卡片" },
-      { src: "https://event.happygocard.com.tw/app/appmember/2026points/images/pc_title_anniv.png", caption: "週年慶兌換專區" }
     ]
   },
 
